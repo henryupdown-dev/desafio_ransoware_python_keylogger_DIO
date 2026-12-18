@@ -1,4 +1,4 @@
-# Simulação Educacional de Malware em Python (Ambiente Controlado)
+# Aplicação dos conhecimentos adquiridos sobre Ransoware; Keylogger
 
 Projeto prático de estudo e gabarito desenvolvido em dupla para simular, documentar e analisar comportamentos de ransomware e captura de teclas em uma **máquina virtual (VM) isolada**, com foco em recuperação, detecção e defesa.
 
